@@ -1,0 +1,5 @@
+Makanan;nasi goreng;20000.0
+Makanan;mie goreng;15000.0
+Minuman;jus alpukat;12000.0
+Minuman;kopi;8000.0
+Diskon;promo akhir tahun;0.10

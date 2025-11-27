@@ -1,0 +1,10 @@
+=== STRUK PESANAN ===
+Nama Pelanggan : Alda
+
+nasi goreng - Rp20000.0
+jus alpukat - Rp12000.0
+promo akhir tahun - Rp0.0
+
+Total Sebelum Diskon: Rp32000.0
+Diskon: 10.0%
+Total Akhir: Rp28800.0
